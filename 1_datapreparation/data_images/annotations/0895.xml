@@ -1,0 +1,26 @@
+<annotation>
+	<folder>New MCE project</folder>
+	<filename>0895.jpg</filename>
+	<path>C:\Users\Priest\Desktop\mce labels\New MCE project\0895.jpg</path>
+	<source>
+		<database>Unknown</database>
+	</source>
+	<size>
+		<width>577</width>
+		<height>577</height>
+		<depth>3</depth>
+	</size>
+	<segmented>0</segmented>
+	<object>
+		<name>sad</name>
+		<pose>Unspecified</pose>
+		<truncated>0</truncated>
+		<difficult>0</difficult>
+		<bndbox>
+			<xmin>42</xmin>
+			<ymin>4</ymin>
+			<xmax>521</xmax>
+			<ymax>539</ymax>
+		</bndbox>
+	</object>
+</annotation>

@@ -1,0 +1,38 @@
+<annotation>
+	<folder>files</folder>
+	<filename>0640.jpg</filename>
+	<path>C:\Users\Priest\Desktop\mce labels\New folder\files\0640.jpg</path>
+	<source>
+		<database>Unknown</database>
+	</source>
+	<size>
+		<width>626</width>
+		<height>626</height>
+		<depth>3</depth>
+	</size>
+	<segmented>0</segmented>
+	<object>
+		<name>happy</name>
+		<pose>Unspecified</pose>
+		<truncated>0</truncated>
+		<difficult>0</difficult>
+		<bndbox>
+			<xmin>155</xmin>
+			<ymin>42</ymin>
+			<xmax>350</xmax>
+			<ymax>256</ymax>
+		</bndbox>
+	</object>
+	<object>
+		<name>happy</name>
+		<pose>Unspecified</pose>
+		<truncated>0</truncated>
+		<difficult>0</difficult>
+		<bndbox>
+			<xmin>356</xmin>
+			<ymin>44</ymin>
+			<xmax>550</xmax>
+			<ymax>301</ymax>
+		</bndbox>
+	</object>
+</annotation>

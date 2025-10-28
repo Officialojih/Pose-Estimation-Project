@@ -1,0 +1,38 @@
+<annotation>
+	<folder>New MCE project</folder>
+	<filename>2986.jpg</filename>
+	<path>C:\Users\Priest\Desktop\mce labels\New MCE project\2986.jpg</path>
+	<source>
+		<database>Unknown</database>
+	</source>
+	<size>
+		<width>1024</width>
+		<height>682</height>
+		<depth>3</depth>
+	</size>
+	<segmented>0</segmented>
+	<object>
+		<name>drowsy</name>
+		<pose>Unspecified</pose>
+		<truncated>1</truncated>
+		<difficult>0</difficult>
+		<bndbox>
+			<xmin>283</xmin>
+			<ymin>1</ymin>
+			<xmax>567</xmax>
+			<ymax>210</ymax>
+		</bndbox>
+	</object>
+	<object>
+		<name>drowsy</name>
+		<pose>Unspecified</pose>
+		<truncated>0</truncated>
+		<difficult>0</difficult>
+		<bndbox>
+			<xmin>527</xmin>
+			<ymin>245</ymin>
+			<xmax>815</xmax>
+			<ymax>428</ymax>
+		</bndbox>
+	</object>
+</annotation>
