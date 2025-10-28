@@ -39,7 +39,7 @@ This system serves as a foundation for applications in:
 | Depth Sensing | DepthAI |
 | Hardware | Oak-D Lite Camera |
 | Environment | Jupyter Notebook |
-
+| Image annotation | LabelImg |
 ---
 
 ## ⚙️ Installation and Setup
